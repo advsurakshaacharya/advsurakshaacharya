@@ -1,16 +1,22 @@
-## Hi there 👋
+# Suraksha Acharya
 
-<!--
-**advsurakshaacharya/advsurakshaacharya** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Advocate, Nepal Bar Council
 
-Here are some ideas to get you started:
+Practicing in civil, criminal, and corporate law.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Practice Areas
+
+- Civil Litigation
+- Criminal Defense
+- Corporate & Commercial Law
+- Property Law
+- Family Law
+
+## Portfolio
+
+Website: [surakshaacharya.com.np](https://surakshaacharya.com.np)
+
+## Contact
+
+- Email: contact@surakshaacharya.com.np
+- GitHub: [@advsurakshaacharya](https://github.com/advsurakshaacharya)
